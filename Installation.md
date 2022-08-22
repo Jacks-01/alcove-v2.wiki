@@ -1,7 +1,7 @@
 
 ## Installation
 
-First off there are some files and directories we need to configure for the system to run properly. Within the project directory, find `./config` and 
+First off there are some files and directories we need to configure for the system to run properly. From the project root you will need to create a file named `alcove.ini` under `./config`.
 
 Alcove uses Docker to create a container for the system to run, visit https://www.docker.com/products/docker-desktop/ to download docker desktop for whichever OS you are using.
 
