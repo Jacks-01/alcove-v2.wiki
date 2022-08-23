@@ -66,12 +66,12 @@ Now that you are in the docker folder, run the container using
 ```
 This will setup the container, and allow Alcove to start backing up your system according to your config files. 
 
-*** If you are on windows, you may get an error saying
+***If you are on windows, you may get the following error***
 ```
 alcove-dev  | /usr/bin/env: 'sh\r': No such file or directory
 alcove-dev exited with code 127
 ```
-This error is occuring because of a line ending conflict. You will need to change the following files from CRLF to LF:
+This error is occuring because of a line ending conflict. You can resolve this by changing the following files from CRLF to LF:
 - `docker-entrypoint.sh`
 - `docker-compose.yml`
 - `machine.ini`
